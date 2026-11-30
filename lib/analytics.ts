@@ -170,7 +170,13 @@ const campaignLinks: Record<string, readonly [string, string, string]> = {
   internships_aicte: ['aicte', 'referral', 'bijasa_internships'],
   internships_instagram: ['instagram', 'organic_social', 'bijasa_internships'],
   company_linkedin: ['linkedin', 'organic_social', 'bijasa_brand'],
+  company_instagram: ['instagram', 'organic_social', 'bijasa_brand'],
+  company_facebook: ['facebook', 'organic_social', 'bijasa_brand'],
+  blog_linkedin: ['linkedin', 'organic_social', 'bijasa_blog'],
+  blog_instagram: ['instagram', 'organic_social', 'bijasa_blog'],
 };
+// Campaigns that are our own testing. GA4's internal-traffic filter drops them.
+const internalCampaigns = new Set(['delivery_check']);
 const campaignStorageKey = 'bj-campaign.v1';
 let campaignChoice: string | null = null;
 function knownCampaign(value: string): boolean {
@@ -195,6 +201,7 @@ function campaignFields(): Record<string, string> {
   return definition ? {
     campaign_source: definition[0], campaign_medium: definition[1],
     campaign_name: definition[2], campaign_content: campaignChoice!,
+    ...(internalCampaigns.has(campaignChoice!) ? { traffic_type: 'internal' } : {}),
   } : {};
 }
 function clearCampaign() {
@@ -203,7 +210,7 @@ function clearCampaign() {
   try {
     window.gtag?.('set', {
       campaign_source: undefined, campaign_medium: undefined,
-      campaign_name: undefined, campaign_content: undefined,
+      campaign_name: undefined, campaign_content: undefined, traffic_type: undefined,
     });
   } catch { /* Withdrawing consent must always work. */ }
 }
