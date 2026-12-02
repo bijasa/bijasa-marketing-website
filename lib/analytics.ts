@@ -16,6 +16,7 @@ const routes: Record<string, string> = {
   '/products': 'Products',
   '/blog': 'Blog',
   '/blog/how-we-build': 'How we build article',
+  '/blog/software-cost-india': 'Software cost article',
   '/careers': 'Careers',
   '/careers/internships': 'Internships',
   '/work': 'Product case studies',

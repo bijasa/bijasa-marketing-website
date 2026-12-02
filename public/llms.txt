@@ -28,6 +28,7 @@
 - [Free tools](https://bijasa.com/tools/)
 - [Blog](https://bijasa.com/blog/)
 - [How we build](https://bijasa.com/blog/how-we-build/): why software projects fail before the code, the six rules Bijasa follows, and seven questions to ask a software team before hiring.
+- [What software costs in India (2026)](https://bijasa.com/blog/software-cost-india/): typical market price ranges for websites, online stores, billing software, AI chatbots, mobile apps and custom software, compiled from published 2026 guides, plus hidden costs and when not to build custom.
 - [Careers](https://bijasa.com/careers/)
 - [Internships](https://bijasa.com/careers/internships/): remote, unpaid internships for students in software development and marketing. No fee is charged. Listed on the AICTE National Internship Portal.
 - [Contact](https://bijasa.com/#contact)
