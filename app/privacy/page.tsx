@@ -5,7 +5,7 @@ import { CONTACT_EMAIL } from '@/lib/content';
 export const metadata = searchMetadata('Privacy Policy',
   'How bijasa.com handles your data: contact enquiries, cookies and Google Analytics.', '/privacy/');
 
-const UPDATED = '4 November 2026';
+const UPDATED = '4 December 2026';
 
 export default function Privacy() {
   const mail = <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>;
@@ -43,6 +43,13 @@ export default function Privacy() {
             <p>
               If you click <strong>Decline</strong>, or make no choice, Google Analytics is not loaded and no analytics
               cookies are set.
+            </p>
+            <h3>Cookie-free visit counts</h3>
+            <p>
+              Whatever you choose on the banner, we use Cloudflare Web Analytics to count visits. It sets no cookies,
+              uses no local storage and does not identify or follow you across sites. It records the page address,
+              the referring site, your country and your device and browser type, so we can see how many people visit
+              each page.
             </p>
             <h3>Hosting</h3>
             <p>
@@ -102,7 +109,7 @@ export default function Privacy() {
           <section>
             <h2>Who else processes your data</h2>
             <p>
-              Google (for analytics, if you accept), GitHub (hosting) and the email provider you choose to contact us
+              Google (for analytics, if you accept), Cloudflare (cookie-free visit counts), GitHub (hosting) and the email provider you choose to contact us
               with. Google may process analytics data outside your country, including in the United States, under its
               own data-protection safeguards. We do not sell or share your personal data with anyone else.
             </p>

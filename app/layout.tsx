@@ -72,6 +72,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en" className={`${archivo.variable} ${bricolage.variable} ${caveat.variable}`}>
       <head>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, '\\u003c') }} />
+        {/* Cloudflare Web Analytics: cookie-free visit counts, no consent needed. */}
+        <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "ebfc6cf4f1274ad0ba50b7b26505364d"}' />
       </head>
       <body>
         <SketchDefs />
