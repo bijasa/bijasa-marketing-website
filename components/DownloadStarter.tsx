@@ -11,6 +11,32 @@ interface Release { version: string; page: string; assets: Asset[] }
 
 // Bijasa's release service (cached copy of GitHub's latest release, so visitors never hit GitHub's rate limit)
 const RELEASES_API = 'https://bijasa-admin.bijasa-admin.workers.dev/api/v1/releases/';
+const EVENTS_API = 'https://bijasa-admin.bijasa-admin.workers.dev/api/v1/events';
+const SOURCES = ['whatsapp', 'linkedin', 'instagram', 'facebook', 'google', 'email', 'website', 'direct', 'other'];
+
+/** Where the visitor came from: ?utm_source= first, then the referring site. */
+function source(): string {
+  const utm = new URLSearchParams(window.location.search).get('utm_source')?.toLowerCase();
+  if (utm) return SOURCES.includes(utm) ? utm : 'other';
+  let host = '';
+  try { host = new URL(document.referrer).hostname; } catch { return 'direct'; }
+  if (/whatsapp|wa\.me/.test(host)) return 'whatsapp';
+  if (/linkedin|lnkd\.in/.test(host)) return 'linkedin';
+  if (/instagram/.test(host)) return 'instagram';
+  if (/facebook|fb\.com/.test(host)) return 'facebook';
+  if (/google\./.test(host)) return 'google';
+  if (/mail\./.test(host)) return 'email';
+  if (/bijasa\.com$/.test(host)) return 'website';
+  return 'other';
+}
+
+/** Anonymous count for the download funnel: product, step, source and platform only. */
+function count(product: string, kind: 'visit' | 'download', platform: string) {
+  try {
+    fetch(EVENTS_API, { method: 'POST', keepalive: true, headers: { 'Content-Type': 'text/plain' },
+      body: JSON.stringify({ product, kind, source: source(), platform }) }).catch(() => {});
+  } catch { /* counting never blocks the download */ }
+}
 
 const PRODUCTS: Record<Product, { name: string; repo: string; mac: boolean; windows: RegExp; macArm?: RegExp; macIntel?: RegExp }> = {
   bijadex: { name: 'Bijadex', repo: 'bijasa/bijadex-releases', mac: true, windows: /-win-x64\.exe$/, macArm: /-mac-arm64\.dmg$/, macIntel: /-mac-x64\.dmg$/ },
@@ -45,7 +71,9 @@ export function DownloadStarter({ product }: { product: Product }) {
   const [copied, setCopied] = useState(false);
 
   useEffect(() => {
-    setPlatform(detect());
+    const detected = detect();
+    setPlatform(detected);
+    count(product, 'visit', detected);
     fetch(RELEASES_API + product)
       .then(r => (r.ok ? r.json() : null))
       .then(setRelease)
@@ -61,6 +89,7 @@ export function DownloadStarter({ product }: { product: Product }) {
   const start = (asset: Asset | undefined, kind: string) => {
     if (!asset) { window.location.href = releasePage; return; }
     track('download_start', { product, platform: kind });
+    count(product, 'download', kind);
     setStarted(true);
     window.location.href = asset.url;
   };
@@ -97,7 +126,7 @@ export function DownloadStarter({ product }: { product: Product }) {
       {release === undefined && <p>Finding the latest version…</p>}
       {platform === 'windows' && windows && (
         <p>{started ? 'Check your browser’s downloads. ' : 'Starting the download for Windows… '}
-          If it does not start, <a href={windows.url} onClick={() => track('download_start', { product, platform: 'windows' })}>download {windows.name}</a> ({mb(windows.size)}).</p>
+          If it does not start, <a href={windows.url} onClick={() => { track('download_start', { product, platform: 'windows' }); count(product, 'download', 'windows'); }}>download {windows.name}</a> ({mb(windows.size)}).</p>
       )}
       <p className="dl-actions">
         {(platform !== 'windows' || !windows) && (

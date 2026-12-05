@@ -5,7 +5,7 @@ import { CONTACT_EMAIL } from '@/lib/content';
 export const metadata = searchMetadata('Privacy Policy',
   'How bijasa.com handles your data: contact enquiries, cookies and Google Analytics.', '/privacy/');
 
-const UPDATED = '4 December 2026';
+const UPDATED = '5 December 2026';
 
 export default function Privacy() {
   const mail = <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>;
@@ -50,6 +50,13 @@ export default function Privacy() {
               uses no local storage and does not identify or follow you across sites. It records the page address,
               the referring site, your country and your device and browser type, so we can see how many people visit
               each page.
+            </p>
+            <h3>Download pages</h3>
+            <p>
+              On our download pages, your browser tells our own server that the page was opened and, if you click, that a
+              download started, with the app, your device type (for example Windows or phone) and where you came from (for
+              example WhatsApp or LinkedIn, from the link or the referring site). We keep only daily totals. We do not store
+              your IP address, set a cookie or give you an ID, so these counts cannot identify you.
             </p>
             <h3>Hosting</h3>
             <p>
