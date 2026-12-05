@@ -517,3 +517,8 @@ main { min-width: 0; overflow-x: clip; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; animation: none !important; }
 }
+
+/* Download pages */
+.dl-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
+.legal ol { margin: 0 0 16px; padding-left: 22px; }
+.legal ol li { margin-bottom: 6px; }

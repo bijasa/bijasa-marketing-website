@@ -15,7 +15,7 @@ export const caseStudies = [
     "description": "A Bijasa product case study: Bijadex, a desktop billing and stock app for retail shops, with barcode scanning, weighed items, GST bills, UPI and khata.",
     "intro": "A billing and stock app for retail counters. The cashier scans or types an item, weighs loose goods, takes cash, UPI or khata, and prints a GST bill. Records stay on the shop computer.",
     "summary": "How a counter app handles barcode scanning, loose items, GST-inclusive prices and more than one counter on the shop Wi-Fi.",
-    "url": "https://github.com/bijasa/bijadex-releases/releases/latest",
+    "url": "/download/bijadex/",
     "image": "/work/bijadex.jpg",
     "imageAlt": "Bijadex bill screen with six grocery lines including loose basmati rice weighed at 1.250 kg, a ₹928 total with GST included, and cash, UPI, card and khata payment choices.",
     "caption": "The Bijadex bill screen from the desktop app, version 1.1. The shop, items and amounts are sample data.",
@@ -51,8 +51,8 @@ export const caseStudies = [
     ],
     "evidence": [
       {
-        "label": "Download the latest release",
-        "href": "https://github.com/bijasa/bijadex-releases/releases/latest"
+        "label": "Download Bijadex",
+        "href": "/download/bijadex/"
       }
     ],
     "flow": [
@@ -82,7 +82,7 @@ export const caseStudies = [
     "description": "A Bijasa product case study: GearShift, workshop software that tracks every car from check-in to pickup, with bays, job cards, customer estimate approval and payments.",
     "intro": "Workshop software for car service garages. It shows every bay on one screen and follows each car from check-in to pickup, with job cards, parts, customer approval and payment.",
     "summary": "How a live floor view, job cards and a private customer link keep a car service visit on track.",
-    "url": "https://github.com/bijasa/gearshift-releases/releases/latest",
+    "url": "/download/gearshift/",
     "image": "/work/gearshift.jpg",
     "imageAlt": "GearShift Live Floor with twelve service bays, a Mahindra Scorpio-N in repair in bay 1, a Tata Nexon EV ready for pickup in bay 4, and its job details panel.",
     "caption": "The GearShift Live Floor in its demo workspace. The workshop, vehicles and technician are sample data.",
@@ -118,8 +118,8 @@ export const caseStudies = [
     ],
     "evidence": [
       {
-        "label": "Download the latest release",
-        "href": "https://github.com/bijasa/gearshift-releases/releases/latest"
+        "label": "Download GearShift",
+        "href": "/download/gearshift/"
       },
       {
         "label": "Ask Bijasa for a GearShift demo",

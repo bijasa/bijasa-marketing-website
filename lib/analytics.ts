@@ -24,6 +24,8 @@ const routes: Record<string, string> = {
   '/work/typing-practice': 'Typing practice case study',
   '/work/bijadex': 'Bijadex case study',
   '/work/gearshift': 'GearShift case study',
+  '/download/bijadex': 'Download Bijadex',
+  '/download/gearshift': 'Download GearShift',
 };
 const studies: Record<string, string> = {
   '/work/invoicing-platform': 'invoicing_platform', '/work/typing-practice': 'typing_practice',
@@ -42,6 +44,7 @@ const rules: Record<string, Record<string, readonly string[]>> = {
   contact_start: {}, contact_form_ready: {},
   contact_handoff: { method: ['gmail', 'outlook', 'mail_app', 'copy', 'email_button'] },
   generate_lead: { method: ['endpoint'] },
+  download_start: { product: ['bijadex', 'gearshift'], platform: ['windows', 'mac_arm64', 'mac_x64'] },
   service_explore: { service: ['web-mobile-development', 'cloud-platforms-devops', 'data-engineering-ai'] },
 };
 let sessionConsent: Consent | undefined;
