@@ -19,7 +19,7 @@ export default function DownloadGearShift() {
           <li>Accept the agreement and finish setup. Open <strong>GearShift</strong> from the Start menu, create your workshop account, and accept the agreement by typing your name.</li>
           <li>Use <strong>Back up workshop data</strong> from the Start menu regularly.</li>
         </ol>
-        <p>Questions: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a> · <a href="/work/gearshift/">About GearShift</a></p>
+        <p>Questions: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a> · <a href="/work/gearshift/">About GearShift</a> · <a href="/download/bijadex/">Run a shop? Get Bijadex</a> · <a href="/download/">All downloads</a></p>
       </section>
     </ContentPage>
   );

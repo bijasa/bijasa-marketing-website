@@ -23,7 +23,7 @@ export default function DownloadBijadex() {
           <li>Open the downloaded <code>.dmg</code> and drag Bijadex to Applications.</li>
           <li>The first time, right-click Bijadex and choose <strong>Open</strong>.</li>
         </ol>
-        <p>Already using Bijadex on Windows? You do not need to download again: it updates itself. Questions: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a> · <a href="/work/bijadex/">About Bijadex</a></p>
+        <p>Already using Bijadex on Windows? You do not need to download again: it updates itself. Questions: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a> · <a href="/work/bijadex/">About Bijadex</a> · <a href="/download/gearshift/">Run a car workshop? Get GearShift</a> · <a href="/download/">All downloads</a></p>
       </section>
     </ContentPage>
   );

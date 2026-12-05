@@ -24,6 +24,7 @@ const routes: Record<string, string> = {
   '/work/typing-practice': 'Typing practice case study',
   '/work/bijadex': 'Bijadex case study',
   '/work/gearshift': 'GearShift case study',
+  '/download': 'Downloads',
   '/download/bijadex': 'Download Bijadex',
   '/download/gearshift': 'Download GearShift',
 };
