@@ -74,7 +74,7 @@ export const caseStudies = [
     "who": "Garage",
     "for": "For car service workshops",
     "status": "Windows app",
-    "cta": "Ask for a GearShift demo",
+    "cta": "Download GearShift",
     "width": 1280,
     "height": 800,
     "tone": "gearshift",
@@ -82,7 +82,7 @@ export const caseStudies = [
     "description": "A Bijasa product case study: GearShift, workshop software that tracks every car from check-in to pickup, with bays, job cards, customer estimate approval and payments.",
     "intro": "Workshop software for car service garages. It shows every bay on one screen and follows each car from check-in to pickup, with job cards, parts, customer approval and payment.",
     "summary": "How a live floor view, job cards and a private customer link keep a car service visit on track.",
-    "url": "/#contact",
+    "url": "https://github.com/bijasa/gearshift-releases/releases/latest",
     "image": "/work/gearshift.jpg",
     "imageAlt": "GearShift Live Floor with twelve service bays, a Mahindra Scorpio-N in repair in bay 1, a Tata Nexon EV ready for pickup in bay 4, and its job details panel.",
     "caption": "The GearShift Live Floor in its demo workspace. The workshop, vehicles and technician are sample data.",
@@ -117,6 +117,10 @@ export const caseStudies = [
       "Private customer links for estimate approval, with UPI and cash payments."
     ],
     "evidence": [
+      {
+        "label": "Download the latest release",
+        "href": "https://github.com/bijasa/gearshift-releases/releases/latest"
+      },
       {
         "label": "Ask Bijasa for a GearShift demo",
         "href": "/#contact"
