@@ -23,6 +23,7 @@
 
 - [Home](https://bijasa.com/)
 - [Services](https://bijasa.com/services/)
+- [Book a call](https://bijasa.com/book/): pick a time to talk about a software project with the engineering team.
 - [Products](https://bijasa.com/products/)
 - [Product case studies](https://bijasa.com/work/)
 - [Free tools](https://bijasa.com/tools/)

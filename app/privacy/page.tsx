@@ -5,7 +5,7 @@ import { CONTACT_EMAIL } from '@/lib/content';
 export const metadata = searchMetadata('Privacy Policy',
   'How bijasa.com handles your data: contact enquiries, cookies and Google Analytics.', '/privacy/');
 
-const UPDATED = '5 December 2026';
+const UPDATED = '1 January 2027';
 
 export default function Privacy() {
   const mail = <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>;
@@ -33,6 +33,14 @@ export default function Privacy() {
             <h3>When you contact us</h3>
             <p>
               In this V2 review build, direct delivery is not enabled on the public site. Locally, test submissions go only to a local mock that does not store your enquiry or send email. You can prepare an email draft, open it in Gmail, Outlook or your email app, or copy it. Preparing or copying a draft does not send it. If you choose to send an email, we receive the name, email address, optional company and budget, project type and description you include. We use these details to respond and discuss your enquiry, and keep them only as long as needed for the conversation and any work that follows. Do not include confidential or sensitive information in an initial enquiry.
+            </p>
+            <h3>When you book a call</h3>
+            <p>
+              The calendar on our <a href="/book/">booking page</a> is provided by Cal.com. It loads from Cal.com when
+              you open that page, so Cal.com receives technical data such as your IP address, and may use its own
+              cookies or browser storage. If you book, Cal.com processes your name, email address and answers for us,
+              and sends the confirmation. We use them only to prepare for and hold the call. See{' '}
+              <a href="https://cal.com/privacy">Cal.com&rsquo;s privacy policy</a>.
             </p>
             <h3>Analytics, only with your consent</h3>
             <p>

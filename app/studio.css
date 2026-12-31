@@ -522,3 +522,12 @@ main { min-width: 0; overflow-x: clip; }
 .dl-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
 .legal ol { margin: 0 0 16px; padding-left: 22px; }
 .legal ol li { margin-bottom: 6px; }
+
+/* Booking page: calendar close to the top */
+.legal.book { padding-top: clamp(36px, 4vw, 56px); }
+.book .legal-h { font-size: clamp(36px, 4.4vw, 60px); max-width: 20ch; }
+.book .legal-tree { width: 200px; justify-self: end; }
+.legal.book .legal-lede { margin: 20px 0 28px; }
+.book .book-cal { margin-top: 20px; min-height: 420px; }
+.book .book-note { margin: 0 0 16px; }
+@media (max-width: 560px) { .legal.book section { padding: 20px 12px; } .book .legal-tree { display: none; } }
