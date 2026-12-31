@@ -32,7 +32,7 @@ export default function Privacy() {
             <h2>What we collect</h2>
             <h3>When you contact us</h3>
             <p>
-              In this V2 review build, direct delivery is not enabled on the public site. Locally, test submissions go only to a local mock that does not store your enquiry or send email. You can prepare an email draft, open it in Gmail, Outlook or your email app, or copy it. Preparing or copying a draft does not send it. If you choose to send an email, we receive the name, email address, optional company and budget, project type and description you include. We use these details to respond and discuss your enquiry, and keep them only as long as needed for the conversation and any work that follows. Do not include confidential or sensitive information in an initial enquiry.
+              The contact form on this site prepares an email for you. Nothing is sent to us until you press send in Gmail, Outlook or your email app. If you send it, we receive the name, email address, optional company and budget, project type and description you include. We use these details to respond and discuss your enquiry, and keep them only as long as needed for the conversation and any work that follows. Please do not include confidential or sensitive information in a first enquiry.
             </p>
             <h3>When you book a call</h3>
             <p>
