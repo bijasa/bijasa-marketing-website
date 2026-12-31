@@ -1,5 +1,7 @@
 # Enquiry integration and approval boundary
 
+**Live since 1 January 2027.** `.env.production` points the form at `POST /api/v1/enquiries` on the bijasa-admin Worker, which passes messages to the Zoho form "Website enquiry" and confirms only after Zoho accepts. Field rules live in both `lib/contact.ts` and the Worker's `src/enquiry.ts`: change both together. The notes below describe the earlier review build.
+
 The site remains a static GitHub Pages export. No API route, credentials, account or production setting was added. Existing Gmail, Outlook, default email and clipboard flows remain available.
 
 ## Local testing

@@ -14,7 +14,7 @@ function compose(c:ContactInput):Draft {
 export default function ContactForm() {
  const [errors,setErrors]=useState<ContactErrors>({}),[draft,setDraft]=useState<Draft|null>(null),[copied,setCopied]=useState(false);
  const [status,setStatus]=useState(''),[busy,setBusy]=useState(false),[sent,setSent]=useState(false);
- const [config,setConfig]=useState<ReturnType<typeof enquiryConfig>>({mode:'disabled',endpoint:''});
+ const [config,setConfig]=useState<ReturnType<typeof enquiryConfig>>(()=>enquiryConfig('bijasa.com'));
  const form=useRef<HTMLFormElement>(null),started=useRef(false),lock=useRef(false),feedback=useRef<HTMLDivElement>(null);
  useEffect(()=>setConfig(enquiryConfig(window.location.hostname)),[]);
  function read():ContactInput|null {

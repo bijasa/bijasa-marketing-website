@@ -32,7 +32,8 @@ export default function Privacy() {
             <h2>What we collect</h2>
             <h3>When you contact us</h3>
             <p>
-              The contact form on this site prepares an email for you. Nothing is sent to us until you press send in Gmail, Outlook or your email app. If you send it, we receive the name, email address, optional company and budget, project type and description you include. We use these details to respond and discuss your enquiry, and keep them only as long as needed for the conversation and any work that follows. Please do not include confidential or sensitive information in a first enquiry.
+              When you press Send on our contact form, we receive the name, email address, optional company and budget, project type and description you enter. The form sends them through our own server, hosted by Cloudflare, to Zoho Forms, which stores the message for us and emails it to us. Our server does not keep a copy. It uses your IP address briefly to limit repeated sending. If you choose to email us instead, nothing is sent until you press send in your email app. See{' '}
+              <a href="https://www.zoho.com/privacy.html">Zoho&rsquo;s privacy policy</a>. We use these details to respond and discuss your enquiry, and keep them only as long as needed for the conversation and any work that follows. Please do not include confidential or sensitive information in a first enquiry.
             </p>
             <h3>When you book a call</h3>
             <p>
@@ -113,7 +114,7 @@ export default function Privacy() {
               </div>
             </div>
             <p>
-              After consent, approved public campaign labels can help us understand which launch links were used. We keep only a fixed label in this tab's session storage (bj-campaign.v1), until the tab closes or consent is withdrawn. Arbitrary query values are never forwarded. Draft preparation and email/copy actions are separate interaction events, never confirmed leads. A submission event is reserved for acceptance by a configured enquiry endpoint; local mock submissions are excluded. Endpoint acceptance would not itself verify email delivery or qualify a sales lead.
+              After consent, approved public campaign labels can help us understand which launch links were used. We keep only a fixed label in this tab's session storage (bj-campaign.v1), until the tab closes or consent is withdrawn. Arbitrary query values are never forwarded. Draft preparation and email/copy actions are separate interaction events, never confirmed leads. A submission event is recorded, after consent, only when our contact form confirms that your message was accepted. It never includes what you wrote.
             </p>
             <p>
               You can change your choice at any time: <CookieSettingsLink label="open cookie settings" />. If you
@@ -124,7 +125,7 @@ export default function Privacy() {
           <section>
             <h2>Who else processes your data</h2>
             <p>
-              Google (for analytics, if you accept), Cloudflare (cookie-free visit counts), GitHub (hosting) and the email provider you choose to contact us
+              Google (for analytics, if you accept), Cloudflare (cookie-free visit counts and passing on contact form messages), Zoho (contact form messages and our email), Cal.com (call bookings), GitHub (hosting) and the email provider you choose to contact us
               with. Google may process analytics data outside your country, including in the United States, under its
               own data-protection safeguards. We do not sell or share your personal data with anyone else.
             </p>
@@ -134,7 +135,7 @@ export default function Privacy() {
             <h2>How long we keep it</h2>
             <p>
               Analytics data is kept for the period set in our Google Analytics account, at most 14 months, and then
-              deleted automatically. Emails you send us are kept only as long as needed to handle your enquiry and any
+              deleted automatically. Contact form messages and emails you send us are kept only as long as needed to handle your enquiry and any
               work that follows.
             </p>
           </section>
