@@ -51,9 +51,7 @@ async function wait(url){for(let i=0;i<40;i++){try{const r=await fetch(url);if(r
   await page.getByRole('status').filter({hasText:'could not be accepted'}).waitFor();check('Failed submission retains entries',await page.locator('#cf-name').inputValue()==='Local QA');
   await page.unroute('http://127.0.0.1:3401/enquiries');
   await form.getByRole('button',{name:'Test Local Submission'}).click();await page.getByRole('status').filter({hasText:'Local test accepted'}).waitFor();check('Mock success explicitly excludes delivery',await page.getByRole('status').filter({hasText:'Nothing was sent'}).isVisible());
-  await page.locator('#cf-message').fill('Synthetic second local review for email fallback.');
-  await page.locator('.form-alternative summary').click();await page.getByRole('button',{name:'Prepare Email Draft'}).click();
-  check('Email draft remains available',await page.getByRole('link',{name:'Gmail',exact:true}).isVisible());
+  check('No email draft option',await page.getByRole('button',{name:/prepare email/i}).count()===0);
   check('Safe social links',await page.locator('.social-links a').evaluateAll(as=>as.length>0&&as.every(a=>a.target==='_blank'&&a.rel.includes('noopener')&&a.rel.includes('noreferrer')&&!!a.getAttribute('aria-label'))));
   await page.locator('#contact').screenshot({path:path.join(dir,'contact-desktop.png')});
   check('No browser exceptions',errors.length===0,errors);

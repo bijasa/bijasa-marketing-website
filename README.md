@@ -38,7 +38,7 @@ Browser QA uses separately installed Playwright, axe and Lighthouse. Setup and m
 - `app/globals.css` and `app/studio.css`: base styles, design tokens, components and responsive rules.
 - `public/fonts/`: locally served Archivo and its SIL Open Font License.
 
-The live contact form posts to the bijasa-admin Worker (`src/enquiry.ts` there), which passes messages to the Zoho form "Website enquiry"; Zoho emails admin@bijasa.com. Local mocks do not store messages or send email. Existing Gmail, Outlook, email app and draft-copy options remain. See [enquiry setup](docs/V2_ENQUIRY_SETUP.md) before changing the provider. Never place credentials in public environment variables.
+The live contact form posts to the bijasa-admin Worker (`src/enquiry.ts` there), which passes messages to the Zoho form "Website enquiry"; Zoho emails admin@bijasa.com. Local mocks do not store messages or send email. If sending fails, the form shows hello@bijasa.com. See [enquiry setup](docs/V2_ENQUIRY_SETUP.md) before changing the provider. Never place credentials in public environment variables.
 
 ## Review documents
 

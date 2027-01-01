@@ -47,7 +47,7 @@ export default function Privacy() {
             <p>
               If you click <strong>Accept</strong> on our cookie banner, we use Google Analytics 4 to understand how
               people find and use the site. It records things like the pages you view, how you arrived (for example a
-              search or a link), your general location (country or city), device and browser type, and selected navigation, tool-launch, case-study and enquiry actions. Page addresses are limited to known routes; query strings, fragments and referrer paths are excluded. A fixed product label can identify a referral from our invoicing or typing tool. Google Analytics 4 does not store full IP addresses. We use browser-based analytics identifiers, and do not send contact-form entries or email-draft URLs to Google. Advertising signals are disabled.
+              search or a link), your general location (country or city), device and browser type, and selected navigation, tool-launch, case-study and enquiry actions. Page addresses are limited to known routes; query strings, fragments and referrer paths are excluded. A fixed product label can identify a referral from our invoicing or typing tool. Google Analytics 4 does not store full IP addresses. We use browser-based analytics identifiers, and do not send contact-form entries or email links to Google. Advertising signals are disabled.
             </p>
             <p>
               If you click <strong>Decline</strong>, or make no choice, Google Analytics is not loaded and no analytics
@@ -114,7 +114,7 @@ export default function Privacy() {
               </div>
             </div>
             <p>
-              After consent, approved public campaign labels can help us understand which launch links were used. We keep only a fixed label in this tab's session storage (bj-campaign.v1), until the tab closes or consent is withdrawn. Arbitrary query values are never forwarded. Draft preparation and email/copy actions are separate interaction events, never confirmed leads. A submission event is recorded, after consent, only when our contact form confirms that your message was accepted. It never includes what you wrote.
+              After consent, approved public campaign labels can help us understand which launch links were used. We keep only a fixed label in this tab's session storage (bj-campaign.v1), until the tab closes or consent is withdrawn. Arbitrary query values are never forwarded. Clicks on our email address are separate interaction events, never confirmed leads. A submission event is recorded, after consent, only when our contact form confirms that your message was accepted. It never includes what you wrote.
             </p>
             <p>
               You can change your choice at any time: <CookieSettingsLink label="open cookie settings" />. If you

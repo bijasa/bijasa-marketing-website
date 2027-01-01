@@ -268,12 +268,6 @@ main { min-width: 0; overflow-x: clip; }
 .form-foot { margin: 0; }
 .form-foot .btn { margin-bottom: 12px; }
 .form-status { font-size: 14px; color: var(--ink-2); line-height: 1.6; }
-.form-alternative { border-top: 1px solid var(--line); margin-top: 16px; padding-top: 12px; }
-.form-alternative summary { cursor: pointer; padding-block: 10px; font-size: 16px; font-weight: 600; }
-.send-with { padding: 12px 0; gap: 10px; }
-.send-with-l { font-weight: 600; }
-.send-with-opts { gap: 8px; }
-.send-with-opts .btn { min-height: 44px; padding: 10px 16px; font-size: 14px; }
 .hp-field { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
 .form-feedback { margin-bottom: 14px; padding: 12px; border: 1.5px solid var(--copper-dp); border-radius: 12px; font-size: 15px; }
 .form-feedback:empty { display: none; }
